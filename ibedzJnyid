@@ -1,0 +1,9 @@
+```python
+import random
+
+choices = ['A', 'B', 'C', 'D']
+
+for _ in range(15):
+    answer = random.choice(choices)
+    print(answer)
+```
